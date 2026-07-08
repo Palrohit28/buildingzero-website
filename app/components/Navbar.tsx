@@ -3,6 +3,7 @@
 import { useEffect, useState, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
 
 const NAV_LINKS = [
   { label: "Home", href: "#home" },
@@ -92,9 +93,13 @@ export default function Navbar() {
             onClick={() => handleLinkClick("#home")}
             className="flex items-center gap-2.5 shrink-0"
           >
-            <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-neutral-900 to-neutral-700 text-sm font-semibold tracking-tight text-white shadow-sm">
-              B0
-            </span>
+          <Image  
+            src="/logo.png"
+            alt="Building Zero Logo"
+            width={40}
+            height={40}
+            className="h-10 w-10 object-contain"
+            />
             <span className="hidden text-[15px] font-semibold tracking-tight text-neutral-900 sm:block">
               Building Zero
             </span>

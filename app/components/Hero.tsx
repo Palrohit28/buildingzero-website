@@ -18,12 +18,6 @@ const manrope = Manrope({
   display: "swap",
 });
 
-const STATS = [
-  { value: "500+", label: "Projects Delivered" },
-  { value: "50+", label: "Global Clients" },
-  { value: "15+", label: "Countries Served" },
-];
-
 const containerVariants: Variants = {
   hidden: {},
   visible: {
@@ -105,26 +99,13 @@ const Hero = () => {
           variants={containerVariants}
           className="relative z-10 max-w-xl"
         >
-          <motion.div
-            variants={fadeUp}
-            className="inline-flex items-center gap-2 rounded-full border border-emerald-600/20 bg-emerald-50 px-4 py-1.5"
-          >
-            <span className="relative flex h-1.5 w-1.5">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-500 opacity-75" />
-              <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-emerald-600" />
-            </span>
-            <span className="text-[11px] font-semibold tracking-[0.14em] text-emerald-700">
-              TRUSTED ESG &amp; NET ZERO CONSULTANTS
-            </span>
-          </motion.div>
-
           <motion.h1
             variants={fadeUp}
             className="mt-7 text-[2.75rem] font-extrabold leading-[1.08] tracking-tight text-slate-900 sm:text-[3.25rem] lg:text-[3.6rem]"
           >
-            Accelerating the Journey to{" "}
+            Integrated Sustainability Consulting for{" "}
             <span className="bg-gradient-to-r from-emerald-500 via-emerald-600 to-teal-600 bg-clip-text text-transparent">
-              Net Zero
+              Buildings, Businesses &amp; Beyond
             </span>
             .
           </motion.h1>
@@ -133,9 +114,10 @@ const Hero = () => {
             variants={fadeUp}
             className="mt-6 text-[16px] font-medium leading-relaxed text-slate-500 sm:text-[17px]"
           >
-            Building Zero Consultants partners with organizations to create
-            measurable ESG strategies, carbon accounting systems, and
-            sustainability roadmaps that deliver real business value.
+            Building Zero Consultants delivers end-to-end sustainability and
+            net-zero advisory across buildings, businesses, products, events,
+            and training &amp; development — combining science-backed
+            solutions with measurable decarbonization outcomes.
           </motion.p>
 
           <motion.div
@@ -284,44 +266,6 @@ const Hero = () => {
               ))}
             </svg>
           </motion.div>
-
-          {/* ---------------- Floating glass cards ---------------- */}
-          {STATS.map((stat, i) => {
-            const positions = [
-              "left-[-1rem] top-8 sm:left-[-2rem]",
-              "right-[-0.5rem] top-1/2 -translate-y-1/2 sm:right-[-2.25rem]",
-              "left-6 bottom-2 sm:left-4",
-            ];
-            return (
-              <motion.div
-                key={stat.label}
-                initial={{ opacity: 0, y: 16, scale: 0.94 }}
-                animate={
-                  shouldReduceMotion
-                    ? { opacity: 1, y: 0, scale: 1 }
-                    : { opacity: 1, y: [0, -10, 0], scale: 1 }
-                }
-                transition={{
-                  opacity: { duration: 0.6, delay: 1.1 + i * 0.15 },
-                  scale: { duration: 0.6, delay: 1.1 + i * 0.15 },
-                  y: {
-                    duration: 4 + i * 0.6,
-                    repeat: Infinity,
-                    ease: "easeInOut",
-                    delay: 1.4 + i * 0.2,
-                  },
-                }}
-                className={`absolute z-20 w-[9.5rem] rounded-2xl border border-white/60 bg-white/70 p-4 shadow-[0_20px_40px_-16px_rgba(15,23,42,0.25)] backdrop-blur-xl ${positions[i]}`}
-              >
-                <p className="text-xl font-extrabold tracking-tight text-slate-900">
-                  {stat.value}
-                </p>
-                <p className="mt-0.5 text-[11px] font-semibold tracking-[0.03em] text-slate-500">
-                  {stat.label}
-                </p>
-              </motion.div>
-            );
-          })}
         </div>
       </div>
     </section>

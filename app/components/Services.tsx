@@ -2,51 +2,44 @@
 
 import { motion, type Variants } from "framer-motion";
 import {
-  Leaf,
-  Calculator,
-  Map,
-  Recycle,
-  ClipboardList,
-  FileBarChart,
+  Building2,
+  Briefcase,
+  Package,
+  PartyPopper,
+  GraduationCap,
   ArrowRight,
 } from "lucide-react";
 
 const services = [
   {
-    title: "ESG Strategy",
+    title: "Buildings",
     description:
-      "Aligning governance, environmental, and social priorities with long-term business value.",
-    icon: Leaf,
+      "Assessing energy, water, waste, and indoor environment quality to guide retrofits and certifications toward net-zero building performance.",
+    icon: Building2,
   },
   {
-    title: "Carbon Accounting",
+    title: "Businesses",
     description:
-      "Precise measurement and reporting of emissions across Scope 1, 2, and 3 activities.",
-    icon: Calculator,
+      "Building strong ESG foundations, measuring Scope 1, 2, and 3 emissions, and aligning with regulatory and investor expectations.",
+    icon: Briefcase,
   },
   {
-    title: "Net Zero Roadmaps",
+    title: "Products",
     description:
-      "Structured, milestone-driven pathways that turn climate commitments into results.",
-    icon: Map,
+      "Assessing lifecycle impact and guiding products toward carbon-neutral and eco-label certification with circularity in mind.",
+    icon: Package,
   },
   {
-    title: "Life Cycle Assessment",
+    title: "Events",
     description:
-      "Evaluating environmental impact across the full lifecycle of products and services.",
-    icon: Recycle,
+      "Measuring event carbon footprints and embedding sustainability frameworks that engage stakeholders and reduce impact.",
+    icon: PartyPopper,
   },
   {
-    title: "GHG Inventory",
+    title: "Training & Development",
     description:
-      "Comprehensive greenhouse gas inventories built to recognized international standards.",
-    icon: ClipboardList,
-  },
-  {
-    title: "Sustainability Reporting",
-    description:
-      "Board-ready disclosures that meet investor, regulatory, and stakeholder expectations.",
-    icon: FileBarChart,
+      "Equipping teams with the knowledge and skills to champion sustainability and green practices across the organization.",
+    icon: GraduationCap,
   },
 ];
 

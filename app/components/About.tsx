@@ -1,26 +1,26 @@
 "use client";
 
 import { motion, type Variants } from "framer-motion";
-import { Leaf, Calculator, Map } from "lucide-react";
+import { FlaskConical, Network, Handshake } from "lucide-react";
 
 const cards = [
   {
-    title: "ESG Strategy",
+    title: "Science Before Claims",
     description:
-      "Aligning governance, environmental, and social priorities with long-term business value.",
-    icon: Leaf,
+      "Every recommendation is grounded in data, modelling, and globally recognised frameworks — credibility, not conjecture, drives our work.",
+    icon: FlaskConical,
   },
   {
-    title: "Carbon Accounting",
+    title: "Systems Thinking",
     description:
-      "Precise measurement and reporting of emissions across Scope 1, 2, and 3 activities.",
-    icon: Calculator,
+      "Sustainability is interconnected. We view energy, carbon, water, waste, and people as one system, not a set of isolated fixes.",
+    icon: Network,
   },
   {
-    title: "Net Zero Roadmaps",
+    title: "Purpose-Led Prosperity",
     description:
-      "Structured, milestone-driven pathways that turn climate commitments into results.",
-    icon: Map,
+      "Environmental responsibility and long-term economic value advance together — guided by purpose rather than short-term gain.",
+    icon: Handshake,
   },
 ];
 
@@ -63,7 +63,7 @@ export default function About() {
             variants={fadeUp}
             className="text-4xl font-semibold leading-[1.15] tracking-tight text-slate-900 sm:text-5xl"
           >
-            Helping Organizations Build a Sustainable Future
+            Five Pillars. One Partner. Net-Zero with Purpose.
           </motion.h2>
 
           <motion.p
@@ -71,11 +71,11 @@ export default function About() {
             variants={fadeUp}
             className="mt-8 text-base leading-relaxed text-slate-600 sm:text-lg"
           >
-            Building Zero partners with forward-thinking organizations to
-            navigate the complexities of climate action. We combine rigorous
-            analysis with pragmatic strategy, helping leadership teams
-            translate sustainability ambition into measurable, board-ready
-            outcomes.
+            Building Zero Consultants is an integrated sustainability
+            consultancy working across buildings, businesses, products,
+            events, and people. We partner with forward-looking
+            organisations to move beyond isolated interventions, translating
+            sustainability ambition into measurable, long-term impact.
           </motion.p>
 
           <motion.p
@@ -83,10 +83,11 @@ export default function About() {
             variants={fadeUp}
             className="mt-5 text-base leading-relaxed text-slate-600 sm:text-lg"
           >
-            From carbon measurement to full net zero transformation, our
-            approach is grounded in data, tailored to industry, and built to
-            withstand scrutiny — giving our clients the clarity and
-            credibility to lead in a low-carbon economy.
+            Our work sits at the intersection of science, systems, and
+            people. Every engagement blends technical rigor with
+            systems-level thinking and people-centred capacity building —
+            because lasting change comes from informed people and resilient
+            systems, not one-off fixes.
           </motion.p>
         </motion.div>
 
