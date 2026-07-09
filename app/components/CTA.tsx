@@ -14,7 +14,10 @@ const fadeUp: Variants = {
 
 export default function CTA() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-white py-28 md:py-36">
+    <section
+      id="contact"
+      className="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-white py-28 md:py-36"
+    >
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 32 }}
@@ -76,7 +79,8 @@ export default function CTA() {
             viewport={{ once: true, amount: 0.4 }}
             className="relative mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row"
           >
-            <motion.button
+            <motion.a
+              href="#contact"
               whileHover={{ y: -3 }}
               whileTap={{ scale: 0.98 }}
               className="group inline-flex items-center gap-2 rounded-xl bg-white px-7 py-3.5 text-sm font-semibold text-emerald-800 shadow-[0_8px_30px_rgba(15,23,42,0.15)] transition-shadow duration-300 hover:shadow-[0_20px_50px_rgba(15,23,42,0.25)]"
@@ -86,16 +90,17 @@ export default function CTA() {
                 className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                 strokeWidth={2}
               />
-            </motion.button>
+            </motion.a>
 
-            <motion.button
+            <motion.a
+              href="#services"
               whileHover={{ y: -3 }}
               whileTap={{ scale: 0.98 }}
               className="group inline-flex items-center gap-2 rounded-xl border border-white/40 bg-white/10 px-7 py-3.5 text-sm font-semibold text-white backdrop-blur-xl transition-colors duration-300 hover:bg-white/20"
             >
               <Phone className="h-4 w-4" strokeWidth={2} />
               Explore Our Services
-            </motion.button>
+            </motion.a>
           </motion.div>
         </motion.div>
       </div>

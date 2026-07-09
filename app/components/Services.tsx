@@ -54,7 +54,10 @@ const fadeUp: Variants = {
 
 export default function Services() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-white py-28 md:py-36">
+    <section
+      id="services"
+      className="relative overflow-hidden bg-gradient-to-b from-white via-slate-50 to-white py-28 md:py-36"
+    >
       {/* subtle ambient gradient */}
       <div className="pointer-events-none absolute inset-0 -z-10">
         <div className="absolute left-1/2 top-0 h-[560px] w-[560px] -translate-x-1/2 rounded-full bg-emerald-100/40 blur-3xl" />
@@ -129,7 +132,10 @@ export default function Services() {
                     {service.description}
                   </p>
 
-                  <div className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-emerald-700">
+                  <a
+                    href="#contact"
+                    className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-emerald-700"
+                  >
                     <span className="transition-transform duration-300 group-hover:translate-x-1">
                       Learn more
                     </span>
@@ -137,7 +143,7 @@ export default function Services() {
                       className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1"
                       strokeWidth={2}
                     />
-                  </div>
+                  </a>
                 </div>
               </motion.div>
             );

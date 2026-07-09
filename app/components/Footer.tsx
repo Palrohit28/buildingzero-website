@@ -168,24 +168,10 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="mt-16 border-t border-white/10 pt-8">
-          <div className="flex flex-col items-center justify-between gap-4 sm:flex-row">
+          <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <p className="text-center text-xs text-white/40 sm:text-left">
               © 2026 Building Zero Consultants. All rights reserved.
             </p>
-            <div className="flex items-center gap-6">
-              <Link
-                href="/privacy-policy"
-                className="text-xs text-white/40 transition-colors duration-300 hover:text-white"
-              >
-                Privacy Policy
-              </Link>
-              <Link
-                href="/terms-of-use"
-                className="text-xs text-white/40 transition-colors duration-300 hover:text-white"
-              >
-                Terms of Use
-              </Link>
-            </div>
           </div>
         </div>
       </div>
