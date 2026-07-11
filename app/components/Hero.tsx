@@ -4,24 +4,7 @@ import { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { ChevronDown } from "lucide-react";
 
-const containerVariants = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.2,
-      delayChildren: 0.35,
-    },
-  },
-};
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 36 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 1.1, ease: [0.16, 1, 0.3, 1] },
-  },
-};
+const easeOut: [number, number, number, number] = [0.16, 1, 0.3, 1];
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -46,7 +29,7 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0, scale: 1.08 }}
         animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 2.4, ease: [0.16, 1, 0.3, 1] }}
+        transition={{ duration: 2.4, ease: easeOut }}
         style={{ y: bgY, scale: bgScale }}
         className="absolute inset-0 h-full w-full will-change-transform"
       >
@@ -65,7 +48,7 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0, scale: 0.96 }}
         animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 2.8, ease: [0.16, 1, 0.3, 1], delay: 0.15 }}
+        transition={{ duration: 2.8, ease: easeOut, delay: 0.15 }}
         style={{ y: bgY }}
         className="pointer-events-none absolute inset-0 flex select-none items-center justify-center will-change-transform"
       >
@@ -79,15 +62,14 @@ export default function Hero() {
 
       {/* Content */}
       <motion.div
-        variants={containerVariants}
-        initial="hidden"
-        animate="visible"
         style={{ opacity: contentOpacity }}
         className="relative z-10 flex w-full max-w-5xl flex-col items-center px-6 text-center sm:px-8 md:px-10"
       >
         {/* Eyebrow line */}
         <motion.p
-          variants={fadeUp}
+          initial={{ opacity: 0, y: 36 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.1, ease: easeOut, delay: 0.35 }}
           className="mb-5 text-[11px] font-medium uppercase tracking-[0.4em] text-emerald-200/80 sm:mb-6 sm:text-xs md:text-sm"
         >
           Five Pillars. One Partner. Impact with Purpose.
@@ -95,7 +77,9 @@ export default function Hero() {
 
         {/* Main Heading */}
         <motion.h1
-          variants={fadeUp}
+          initial={{ opacity: 0, y: 36 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.1, ease: easeOut, delay: 0.55 }}
           className="font-serif text-[2.75rem] font-medium leading-[1.06] tracking-tight text-white sm:text-6xl md:text-7xl lg:text-[6.5rem] lg:leading-[1.04]"
         >
           Accelerating the Journey
@@ -104,7 +88,9 @@ export default function Hero() {
 
         {/* Supporting paragraph */}
         <motion.p
-          variants={fadeUp}
+          initial={{ opacity: 0, y: 36 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.1, ease: easeOut, delay: 0.75 }}
           className="mx-auto mt-7 max-w-md text-[15px] font-light leading-relaxed text-white/65 sm:mt-8 sm:max-w-xl sm:text-lg"
         >
           Building Zero Consultants partners with organizations to design and
@@ -113,14 +99,16 @@ export default function Hero() {
 
         {/* CTA Buttons */}
         <motion.div
-          variants={fadeUp}
+          initial={{ opacity: 0, y: 36 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 1.1, ease: easeOut, delay: 0.95 }}
           className="mt-10 flex w-full flex-col items-center gap-4 sm:mt-12 sm:w-auto sm:flex-row sm:gap-6"
         >
           <motion.a
             href="#contact"
             whileHover={{ scale: 1.035, y: -2 }}
             whileTap={{ scale: 0.97 }}
-            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.35, ease: easeOut }}
             className="group relative inline-flex w-full items-center justify-center overflow-hidden rounded-full bg-white px-8 py-4 text-sm font-medium tracking-wide text-black shadow-[0_0_0_0_rgba(255,255,255,0)] transition-shadow duration-500 ease-out hover:shadow-[0_8px_30px_-6px_rgba(255,255,255,0.35)] sm:w-auto sm:px-10"
           >
             <span className="pointer-events-none absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-black/10 to-transparent transition-transform duration-700 ease-out group-hover:translate-x-full" />
@@ -131,7 +119,7 @@ export default function Hero() {
             href="#services"
             whileHover={{ scale: 1.035, y: -2 }}
             whileTap={{ scale: 0.97 }}
-            transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
+            transition={{ duration: 0.35, ease: easeOut }}
             className="group relative inline-flex w-full items-center justify-center rounded-full border border-white/25 bg-white/[0.03] px-8 py-4 text-sm font-medium tracking-wide text-white backdrop-blur-sm transition-colors duration-500 ease-out hover:border-white/60 hover:bg-white/10 sm:w-auto sm:px-10"
           >
             <span className="relative z-10">Explore Services</span>
@@ -143,11 +131,7 @@ export default function Hero() {
       <motion.div
         initial={{ opacity: 0, y: -10 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{
-          duration: 1.1,
-          delay: 1.8,
-          ease: [0.16, 1, 0.3, 1],
-        }}
+        transition={{ duration: 1.1, delay: 1.8, ease: easeOut }}
         style={{ opacity: contentOpacity }}
         className="absolute bottom-8 left-1/2 z-10 -translate-x-1/2 sm:bottom-10"
       >
